@@ -7,7 +7,7 @@ It's responsible for generating the chords and scales definition JSON files as w
 ####Add your own Scales and Chords:  
 
 You 'll need to edit the **WMRubyData.rb** file.  
- Just add a line containing a string for the key and an array for the note collection in either of the 2 hashes, like shown in the following block.
+ Just add a line containing a string for the key and an array for the note collection in either of the 2 hashes, like in the following block.
 
 
  	"Whole Tone" =>          [0,2,4,6,8,10,12],   
