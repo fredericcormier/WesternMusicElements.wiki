@@ -1,7 +1,7 @@
 #Welcome to the WesternMusicElements wiki!
 
 
-#WesternMusicElements is a set of Objective-C classes that helps manipulating Western Musical Scales and Chords.
+##WesternMusicElements is a set of Objective-C classes that helps manipulating Western Musical Scales and Chords.
 
 - Access the most commonly used chords and scales  
 - Easy to add your own scales and chords via Ruby 
@@ -9,7 +9,7 @@
 
 
 
-# Quick Start:
+## Quick Start:
 
 Copy all the files in the WMLib folder to your project and  `#import "WMPool.h"` where needed.
 
