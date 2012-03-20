@@ -66,7 +66,7 @@ Of course, each **WMNote** embed that information, as well as the `cpspch` value
 =========================================================================================================
 
 Check the **WMPool.h** and **WMData.h** for more details 
-
+======
 #Western Musical Elements Test app screenshot:
 <center>
 ![screenshot]  
