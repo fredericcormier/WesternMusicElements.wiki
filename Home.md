@@ -4,7 +4,7 @@
 ##WesternMusicElements is a set of Objective-C classes that helps manipulating Western Musical Scales and Chords.
 
 - Access the most commonly used chords and scales  
-- Easy to add your own [scales](https://github.com/fredericcormier/WesternMusicElements/wiki/Scales) and chords via Ruby   
+- Easy to add your own [scales](https://github.com/fredericcormier/WesternMusicElements/wiki/Scales) and [chords](https://github.com/fredericcormier/WesternMusicElements/wiki/Chords) via Ruby   
 - Uses ARC
 
 
