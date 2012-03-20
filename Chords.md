@@ -2,10 +2,10 @@
 ===
 ##Chords Available
 
-WMChordTypeSeventhSus4
-WMChordTypeAugmented7
-WMChordTypeNinth	
-WMChordTypeMinor6	
+WMChordTypeSeventhSus4  
+WMChordTypeAugmented7  
+WMChordTypeNinth  	
+WMChordTypeMinor6  	
 WMChordTypeMajor13	
 WMChordTypeMinor7	
 WMChordTypeMinor	
