@@ -1,6 +1,6 @@
-##Scales Available
+## Scales Available
 ===
-##Chords Available
+## Chords Available
 
 WMChordTypeSeventhSus4  
 WMChordTypeAugmented7  
