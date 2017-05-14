@@ -1,4 +1,4 @@
-##Scales Available
+## Scales Available
 ===
 WMScaleModeAeolian				
 WMScaleModeAlteredScale			
