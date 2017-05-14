@@ -1,5 +1,3 @@
-## Scales Available
-===
 ## Chords Available
 
 WMChordTypeSeventhSus4  
