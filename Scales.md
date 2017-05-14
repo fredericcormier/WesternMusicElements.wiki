@@ -1,5 +1,5 @@
 ## Scales Available
-===
+
 WMScaleModeAeolian				
 WMScaleModeAlteredScale			
 WMScaleModeArabian				
